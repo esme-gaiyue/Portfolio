@@ -138,3 +138,31 @@ footer { padding: 20px var(--gutter); text-align: center; background: #172d25; c
 .photo-credits summary { cursor: pointer; width: fit-content; margin: auto; }
 .photo-credits > span { display: block; margin-top: 5px; }
 .photo-credits a { text-decoration: underline; text-underline-offset: 2px; }
+
+@keyframes enter-softly {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-inner { animation: enter-softly 550ms cubic-bezier(.22, .61, .36, 1) both; }
+  .profile-photo { animation: enter-softly 620ms 90ms cubic-bezier(.22, .61, .36, 1) both; }
+  .reveal-on-scroll {
+    opacity: 0;
+    transform: translateY(12px);
+    transition: opacity 500ms ease, transform 550ms cubic-bezier(.22, .61, .36, 1);
+  }
+  .reveal-on-scroll.is-revealed,
+  .reveal-on-scroll:focus-within {
+    opacity: 1;
+    transform: none;
+  }
+  .downloads a, .contact-links a, .btn {
+    transition: background-color 190ms ease, border-color 190ms ease,
+                opacity 500ms ease, transform 550ms cubic-bezier(.22, .61, .36, 1);
+  }
+}
+
+@media print {
+  .reveal-on-scroll { opacity: 1; transform: none; animation: none; }
+}
