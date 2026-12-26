@@ -136,3 +136,8 @@ footer { padding: 20px var(--gutter); text-align: center; background: #172d25; c
 }
 @media (max-width: 480px) { .contact-links { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.photo-credits { margin-top: 7px; }
+.photo-credits summary { cursor: pointer; width: fit-content; margin: auto; }
+.photo-credits > span { display: block; margin-top: 5px; }
+.photo-credits a { text-decoration: underline; text-underline-offset: 2px; }
