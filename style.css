@@ -123,5 +123,16 @@ footer { padding: 20px var(--gutter); text-align: center; background: #172d25; c
   .city-entry:nth-child(even) .city-photo, .city-entry:nth-child(even) .entry-details { grid-area: auto; }
   .city-photo { min-height: 215px; aspect-ratio: 16 / 10; }
 }
+@media (min-width: 410px) and (max-width: 680px) {
+  .hero { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 16px; padding-inline: 18px; }
+  .hero .eyebrow { margin-bottom: 10px; }
+  .hero h1 { font-size: clamp(2rem, 6.2vw, 3.1rem); }
+  .chinese { margin-top: 8px; font-size: 1rem; }
+  .lead { margin-top: 13px; font-size: .91rem; line-height: 1.4; }
+  .hero-copy { margin-top: 8px; font-size: .83rem; line-height: 1.5; }
+  .hero .actions { gap: 6px; margin-top: 14px; }
+  .hero .btn { min-height: 38px; padding: 6px 9px; font-size: .75rem; }
+  .profile-photo { width: 100%; padding: 5px; }
+}
 @media (max-width: 480px) { .contact-links { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
