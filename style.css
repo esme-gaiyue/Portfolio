@@ -129,7 +129,8 @@ footer { padding: 20px var(--gutter); text-align: center; background: #172d25; c
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 .photo-credits { margin-top: 7px; }
-.photo-credits summary { cursor: pointer; width: fit-content; margin: auto; }
+.photo-credits summary { cursor: pointer; width: fit-content; margin: auto; color: #8fa398; font-size: .70rem; font-weight: 400; }
+.photo-credits summary:hover, .photo-credits summary:focus-visible { color: #d3dfd6; }
 .photo-credits > span { display: block; margin-top: 5px; }
 .photo-credits a { text-decoration: underline; text-underline-offset: 2px; }
 
