@@ -11,7 +11,7 @@ if (!motionPreference.matches && 'IntersectionObserver' in window) {
 
   const revealItems = document.querySelectorAll(
     '.section > .eyebrow, .section > h2, .section > .wide, .section > .chips, ' +
-    '.city-entry, .project-flow, .project-card, .downloads > a, .contact-links > a'
+    '.city-entry, .downloads > a, .contact-links > a'
   );
 
   for (const item of revealItems) {
