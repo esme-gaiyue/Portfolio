@@ -205,3 +205,9 @@ main { position: relative; }
 .downloads a:nth-child(2) { border-left-color: #a87952; }
 .downloads a:nth-child(3) { border-left-color: #ad765d; }
 .contact { background: radial-gradient(ellipse at 92% 8%, #426452, transparent 67%), #19372d; }
+
+.additional-project {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
